@@ -16,7 +16,7 @@ import io.cucumber.testng.CucumberOptions;
 public class TestRunner extends AbstractTestNGCucumberTests {
     // No extra code needed here
 	static {
-        System.out.println("Runner loaded.");
+        System.out.println("Runner loaded..");
         
         
     }
