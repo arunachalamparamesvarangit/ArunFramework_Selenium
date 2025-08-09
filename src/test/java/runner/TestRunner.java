@@ -17,6 +17,8 @@ public class TestRunner extends AbstractTestNGCucumberTests {
     // No extra code needed here
 	static {
         System.out.println("Runner loaded.");
+        System.out.println("Runner loaded.");
+        
     }
 	public TestRunner() {
         System.out.println("TestRunner constructor invoked.");
